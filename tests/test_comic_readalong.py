@@ -70,9 +70,9 @@ class ComicReadAlongTests(unittest.TestCase):
             with pikepdf.open(out_pdf) as pdf:
                 self.assertEqual(len(pdf.pages), 1)
                 page = pdf.pages[0]
-                self.assertEqual(bytes(page.obj.AA.O.Sound.read_raw_bytes()), b"OggS-page-1")
+                self.assertEqual(bytes(page.obj.AA.O.Sound.read_bytes()), b"OggS-page-1")
                 self.assertEqual(len(page.obj.Annots), 1)
-                self.assertEqual(bytes(page.obj.Annots[0].A.Sound.read_raw_bytes()), b"OggS-balloon-1")
+                self.assertEqual(bytes(page.obj.Annots[0].A.Sound.read_bytes()), b"OggS-balloon-1")
 
 
 if __name__ == "__main__":
