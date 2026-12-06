@@ -1,0 +1,23 @@
+# Generated PDFs, page/audio caches, and personal local deploy scripts
+out/
+work/
+deploy_will.sh
+*.pdf
+*.cbz
+*.cbr
+*.ogg
+*.wav
+
+# Python / OS / IDE noise
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+*.swp
